@@ -1,6 +1,4 @@
 
-Common issues and their solutions.
-
 ## Connection Refused
 
 **Error:** `Connection error: Cannot connect to n8n instance`
