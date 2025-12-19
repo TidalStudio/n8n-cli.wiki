@@ -1,4 +1,3 @@
-# Configuration
 
 Before using the CLI, configure your n8n instance credentials.
 
